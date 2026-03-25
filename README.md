@@ -1,5 +1,7 @@
 # Percent Indicator Plus
 
+# 技术支持邮箱(1539841933@qq.com)。
+
 [![pub package](https://img.shields.io/pub/v/percent_indicator_plus.svg)](https://pub.dev/packages/percent_indicator_plus)
 
 Circular, Linear and Multi-segment linear percent indicators
